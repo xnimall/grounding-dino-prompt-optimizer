@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grounding DINO Prompt Optimizer"
+  short_description: "把普通检测需求转为高精度 Grounding DINO 提示方案"
+  default_prompt: "Use $grounding-dino-prompt-optimizer to convert my ordinary detection request into ready-to-run Grounding DINO prompts and calibration settings."
